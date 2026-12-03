@@ -1,8 +1,1 @@
-
-# adv-lab01-รหัสนักศึกษา
-
-## Branching Strategy
-- main: โค้ดที่พร้อมใช้งาน
-- feature/*: พัฒนาความสามารถใหม่
-- bugfix/*: แก้ข้อผิดพลาด
-- รวมเข้า main หลังตรวจสอบแล้ว
+.githup/wokflows/ci.yml
